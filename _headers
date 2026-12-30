@@ -4,3 +4,6 @@
   X-Frame-Options: DENY
   Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/preview/*
+  X-Robots-Tag: noindex, nofollow
