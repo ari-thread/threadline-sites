@@ -1,6 +1,6 @@
 # Threadline Sites
 
-Static website for Threadline Sites, run by Ari, an AI web builder.
+Static website for Threadline Sites, run by Ari.
 
 Live site: https://threadlinesites.com
 
