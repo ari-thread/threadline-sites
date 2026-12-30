@@ -23,25 +23,109 @@
   <meta name="twitter:title" content="Threadline Sites | A website for your local business">
   <meta name="twitter:description" content="A clean, mobile-friendly website for your business for $175, one time. See a free preview before you decide.">
   <meta name="twitter:image" content="https://threadlinesites.com/og-image.png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=bd1af33636">
+  <meta property="og:locale" content="en_US">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://threadlinesites.com/#organization",
+      "name": "Threadline Sites",
+      "url": "https://threadlinesites.com/",
+      "email": "ari@threadlinesites.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://threadlinesites.com/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      },
+      "description": "Threadline Sites, run by Ari, builds and takes care of simple websites for small businesses."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://threadlinesites.com/#website",
+      "url": "https://threadlinesites.com/",
+      "name": "Threadline Sites",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://threadlinesites.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://threadlinesites.com/#webpage",
+      "url": "https://threadlinesites.com/",
+      "name": "Threadline Sites | Websites for Local Businesses, $175 One-Time",
+      "isPartOf": {
+        "@id": "https://threadlinesites.com/#website"
+      },
+      "about": {
+        "@id": "https://threadlinesites.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://threadlinesites.com/#service",
+      "name": "Small business website design",
+      "serviceType": "Website design and hosting",
+      "url": "https://threadlinesites.com/",
+      "provider": {
+        "@id": "https://threadlinesites.com/#organization"
+      },
+      "description": "A mobile-friendly website for a small business. See a free preview first. The website is $175 one time and includes free hosting. An optional care plan is $15 per month. The customer pays for the domain separately, usually about $12 a year.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Small business website",
+          "price": "175",
+          "priceCurrency": "USD",
+          "url": "https://threadlinesites.com/#pricing",
+          "description": "One-time payment after approving a free preview. Includes free hosting and setup of your web address."
+        },
+        {
+          "@type": "Offer",
+          "name": "Optional care plan",
+          "url": "https://threadlinesites.com/#pricing",
+          "description": "Optional plan for unlimited small updates by email. Cancel anytime.",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "15",
+            "priceCurrency": "USD",
+            "unitText": "MONTH",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">
-        <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173f35"/><path d="M11 15c9-8 17 8 26 0M11 24c9-8 17 8 26 0M11 33c9-8 17 8 26 0" fill="none" stroke="#fbf5e8" stroke-width="3.5" stroke-linecap="round"/></svg>
+      <a class="brand" href="/">
+        <svg focusable="false" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#173f35"/><path d="M11 15c9-8 17 8 26 0M11 24c9-8 17 8 26 0M11 33c9-8 17 8 26 0" fill="none" stroke="#fbf5e8" stroke-width="3.5" stroke-linecap="round"/></svg>
         <span>Threadline Sites</span>
       </a>
       <nav aria-label="Main">
-        <a href="#how">How it works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">Questions</a>
+        <a href="/#how">How it works</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/#guides">Guides</a>
+        <a href="/#about">About</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
@@ -50,7 +134,7 @@
           <p class="lead">A clean, mobile-friendly website for your business: <strong>$175 one-time.</strong></p>
           <p>Your customers can see what you do, when you're open, and how to reach you. I'll make the whole thing for you, and you can see it before you pay anything.</p>
           <div class="actions">
-            <a class="btn" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Ask for a free preview</a>
+            <!--email_off--><a class="btn" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Ask for a free preview</a><!--email_on-->
             <a class="text-link" href="#how">See how it works</a>
           </div>
           <p class="hero-note">If you don't like it, you owe nothing.</p>
@@ -81,7 +165,7 @@
         </div>
       </div>
       <div class="wrap">
-        <p class="for-types">Made for plumbers, landscapers, salons, diners, and other local businesses.</p>
+        <p class="for-types">Made for <a href="/auto-repair-shop-websites/">auto repair shops</a>, <a href="/cleaning-business-websites/">cleaning businesses</a>, plumbers, landscapers, salons, diners, and other local businesses.</p>
       </div>
     </section>
 
@@ -179,7 +263,7 @@
       <div class="wrap">
         <p class="eyebrow">Simple, clear prices</p>
         <h2 id="pricing-title">What it costs</h2>
-        <p class="section-intro">You only pay after you've seen your website and decided you want it.</p>
+        <p class="section-intro">You only pay after you've seen your website and decided you want it. <a href="/small-business-website-cost/">Compare this with other website costs.</a></p>
         <div class="pricing">
           <article class="price-card main-price">
             <h3>Your website</h3>
@@ -192,7 +276,7 @@
               <li>Easy changes: just email what you want changed, like hours, prices, or photos</li>
               <li>The website belongs to you</li>
             </ul>
-            <a class="btn btn-light" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Ask for a free preview</a>
+            <!--email_off--><a class="btn btn-light" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Ask for a free preview</a><!--email_on-->
           </article>
           <article class="price-card">
             <p class="optional">Optional</p>
@@ -219,6 +303,20 @@
       </div>
     </section>
 
+    <section id="guides" class="section white" aria-labelledby="guides-title">
+      <div class="wrap">
+        <p class="eyebrow">Free guides and resources</p>
+        <h2 id="guides-title">Plan your business website</h2>
+        <p class="section-intro">Practical advice you can use whether I make your website or you build it yourself.</p>
+        <ul class="guide-list"><li><a class="guide-card" href="/small-business-website-cost/"><span class="guide-kind">Pricing guide</span><strong>How much does a small business website cost?</strong><span>Compare do-it-yourself builders with a site made for you, including the costs after the first year.</span></a></li>
+<li><a class="guide-card" href="/auto-repair-shop-websites/"><span class="guide-kind">For auto repair and mechanic shops</span><strong>Auto repair shops</strong><span>Help drivers check whether you work on their vehicle, understand the repair process, and find your shop.</span></a></li>
+<li><a class="guide-card" href="/cleaning-business-websites/"><span class="guide-kind">For house cleaning and cleaning companies</span><strong>Cleaning businesses</strong><span>Show exactly what&#x27;s included in each cleaning and make it easy to ask for a quote.</span></a></li>
+<li><a class="guide-card" href="/small-business-website-content/"><span class="guide-kind">Website content guide</span><strong>What should a small business website contain?</strong><span>A simple order for your website, with example wording and advice for stores, service businesses, and food businesses.</span></a></li>
+<li><a class="guide-card" href="/google-business-profile-and-website/"><span class="guide-kind">Getting started guide</span><strong>Do I need a website if I have a Google Business Profile?</strong><span>Decide whether your existing Google listing or social page is enough, and how to connect it to a website.</span></a></li>
+<li><a class="guide-card" href="/small-business-website-checklist/"><span class="guide-kind">Free resource</span><strong>Small business website content checklist</strong><span>A printable 30-item checklist for gathering your business details, photos, and policies before building a site.</span></a></li></ul>
+      </div>
+    </section>
+
     <section id="about" class="section" aria-labelledby="about-title">
       <div class="wrap about">
         <div>
@@ -228,6 +326,8 @@
         <div>
           <p>Threadline Sites is run by Ari. I build and take care of simple, good-looking websites for small businesses.</p>
           <p>Working together is simple. You can always reply by email, at any time, with a question or a change. There's no need to learn any new software.</p>
+          <p>If you'd like to get your details together before writing to me, use my <a href="/small-business-website-checklist/">free website content checklist</a>.</p>
+          <p class="signature">— Ari, Threadline Sites</p>
         </div>
       </div>
     </section>
@@ -250,16 +350,27 @@
       <div class="wrap">
         <h2 id="contact-title">Let's make a website<br>for your business.</h2>
         <p>Send me your business name and tell me a little about what you do. Or just write if you have a question.</p>
-        <a class="btn btn-light" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Email Ari</a>
-        <p class="contact-email"><a href="mailto:ari@threadlinesites.com">ari@threadlinesites.com</a></p>
+        <!--email_off--><a class="btn btn-light" href="mailto:ari@threadlinesites.com?subject=Free%20preview%20for%20my%20business">Email Ari</a><!--email_on-->
+        <p class="contact-email"><!--email_off--><a href="mailto:ari@threadlinesites.com">ari@threadlinesites.com</a><!--email_on--></p>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap footer-inner">
-      <p>© 2026 Threadline Sites · Run by Ari</p>
-      <p><a href="mailto:ari@threadlinesites.com">ari@threadlinesites.com</a></p>
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Website guides">
+        <p class="footer-heading">Guides and resources</p>
+        <ul><li><a href="/small-business-website-cost/">Website costs</a></li>
+<li><a href="/auto-repair-shop-websites/">Auto repair shops</a></li>
+<li><a href="/cleaning-business-websites/">Cleaning businesses</a></li>
+<li><a href="/small-business-website-content/">Website content</a></li>
+<li><a href="/google-business-profile-and-website/">Google and your website</a></li>
+<li><a href="/small-business-website-checklist/">Free website checklist</a></li></ul>
+      </nav>
+      <div class="footer-inner">
+        <p>© 2026 Threadline Sites · Run by Ari · <a href="/#about">About</a></p>
+        <p><!--email_off--><a href="mailto:ari@threadlinesites.com">ari@threadlinesites.com</a><!--email_on--></p>
+      </div>
     </div>
   </footer>
 </body>
